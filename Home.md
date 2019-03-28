@@ -1,6 +1,6 @@
 Welcome to the mahjong wiki!
 Plan:
-Make plan
-Find designer
-Find FE
-Find mobile developer
+1. Make plan
+2. Find designer
+3. Find FE
+4. Find mobile developer
