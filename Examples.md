@@ -1,1 +1,1 @@
-1. [Lichess.org](Lichess.org)
+1. [Http://Lichess.org](Lichess.org)
