@@ -2,7 +2,7 @@
 Plan:
 1. Make plan
 2. Design
-  1. Описание функционала
+   1. Описание функционала
   0. Макет расположения элементов
 3. Find FE
 4. Find android developer
